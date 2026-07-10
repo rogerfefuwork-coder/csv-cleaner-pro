@@ -1,0 +1,10 @@
+--- REPORTE DE LIMPIEZA ---
+Filas originales: 6
+Filas finales: 4
+Duplicados eliminados: 2
+
+Valores vacíos por columna:
+nombre    0
+email     1
+ciudad    0
+edad      1
